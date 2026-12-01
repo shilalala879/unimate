@@ -51,18 +51,20 @@ UniMate addresses these challenges by creating a centralized digital space where
 | 🔍 Lost & Found         | Report and find lost belongings                   |
 | 👤 Student Profile      | Manage your student information                   |
 
+
 ## 🛠️ Tech Stack
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,js,html,css,git,github](https://skillicons.dev/icons?i=react,js,html,css,git,github)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,git,github" alt="Tech Stack" />
+</p>
 
-- **Frontend:** React, HTML, CSS, JavaScript
-- **AI Integration:** Google Gemini / Gemma (as configured)
-- **Development Environment:** Google AI Studio
-- **Version Control:** Git and GitHub
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-*Update the technology list to reflect the actual implementation.*
 
 ## 🎨 Design Philosophy
 
