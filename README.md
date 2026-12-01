@@ -140,4 +140,3 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 &#x20; \<br>\<br>
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
 \</p>
-
