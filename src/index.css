@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-indigo-50: #F3EEFF;
+  --color-indigo-100: #EAE4FF;
+  --color-indigo-200: #DCD1FA;
+  --color-indigo-300: #B9A5F5;
+  --color-indigo-400: #997EEB;
+  --color-indigo-500: #8666E3;
+  --color-indigo-600: #7655D9;
+  --color-indigo-700: #6342C7;
+  --color-indigo-800: #4E33A1;
+  --color-indigo-900: #392478;
+  --color-indigo-950: #24174D;
+
+  --color-slate-50: #F3EEFF;
+  --color-slate-100: #EAE4FF;
+  --color-slate-200: #DCD1FA;
+  --color-slate-300: #C8BAF5;
+  --color-slate-400: #8D85AA;
+  --color-slate-500: #716B88;
+  --color-slate-600: #575072;
+  --color-slate-700: #3D385C;
+  --color-slate-800: #2C274E;
+  --color-slate-900: #202044;
+  --color-slate-950: #151430;
+}
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #202044;
+    background-color: #EAE4FF;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(185, 165, 245, 0.45) 0%, transparent 42%),
+      radial-gradient(circle at 86% 14%, rgba(255, 255, 255, 0.78) 0%, transparent 38%),
+      radial-gradient(circle at 76% 84%, rgba(118, 85, 217, 0.14) 0%, transparent 46%),
+      linear-gradient(135deg, #EAE4FF 0%, #F3EEFF 48%, #E4DAFF 100%);
+    background-attachment: fixed;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.2s ease;
+  }
+
+  html.dark body {
+    color: #EAE4FF;
+    background-color: #131026;
+    background-image:
+      radial-gradient(circle at 14% 10%, rgba(118, 85, 217, 0.24) 0%, transparent 44%),
+      radial-gradient(circle at 86% 18%, rgba(185, 165, 245, 0.12) 0%, transparent 40%),
+      linear-gradient(135deg, #131026 0%, #1B1636 52%, #15112B 100%);
+    background-attachment: fixed;
+  }
+
+  /* Accessible focus indicators for keyboard navigation */
+  :focus-visible {
+    outline: 2px solid #7655D9;
+    outline-offset: 2px;
+  }
+}
+
+/* Lavender Dream translucent glassmorphism & natural depth for cards and panels */
+html:not(.dark) :is(.rounded-2xl, .rounded-3xl).bg-white {
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 12px 30px -12px rgba(118, 85, 217, 0.14),
+    0 2px 8px -2px rgba(32, 32, 68, 0.04);
+}
+
+html.dark :is(.rounded-2xl, .rounded-3xl).dark\:bg-slate-900 {
+  background-color: rgba(32, 32, 68, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 14px 32px -12px rgba(8, 5, 22, 0.55),
+    0 2px 10px -2px rgba(118, 85, 217, 0.12);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #B9A5F5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7655D9;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #4E33A1;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #7655D9;
+}

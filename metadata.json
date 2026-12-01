@@ -1,0 +1,6 @@
+{
+  "name": "Fresher's Hub",
+  "description": "Your College. One Place. The all-in-one companion for first-year college students to navigate campus, academics, clubs, deadlines, resources, and mentors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
