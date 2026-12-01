@@ -144,10 +144,10 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 
 ---
 
-\<p align="center">
-&#x20; \<b>🎓 UniMate — Your College Companion\</b>
-&#x20; \<br>
-&#x20; \<i>Making every college journey a little easier.\</i>
-&#x20; \<br>\<br>
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
+---
+
+<p align="center">
+  <b>🎓 UniMate — Your College Companion</b><br>
+  <i>Making every college journey a little easier.</i><br><br>
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
