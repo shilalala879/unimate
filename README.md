@@ -1,12 +1,24 @@
+
 # 🎓 UniMate — Your College Companion
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=180&section=header&text=UniMate&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=Your%20College%20Companion&descSize=20&descAlignY=75](https://capsule-render.vercel.app/api?type=rect\&color=gradient\&customColorList=12,20,24\&height=180\&section=header\&text=UniMate\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&desc=Your%20College%20Companion\&descSize=20\&descAlignY=75)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B72D8,100:C9B8F5&height=200&section=header&text=UniMate&fontSize=55&fontColor=ffffff&desc=Your%20College%20Companion&descSize=20&descAlignY=75" width="100%" />
+</p>
 
-\<p align="center">   \<b>✨ Everything you need for college, all in one place.\</b>   \<br>   A smarter way to explore, connect, learn and experience college life. \</p>
+<p align="center">
+  <b>✨ Everything you need for college, all in one place.</b>
+  <br>
+  A smarter way to explore, connect, learn and experience college life.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-UniMate-8B72D8?style=for-the-badge](https://img.shields.io/badge/Project-UniMate-8B72D8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Category-EdTech-6478D0?style=for-the-badge](https://img.shields.io/badge/Category-EdTech-6478D0?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/AI-Powered-9B83E8?style=for-the-badge](https://img.shields.io/badge/AI-Powered-9B83E8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-UniMate-8B72D8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Category-EdTech-6478D0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Powered-9B83E8?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" />
+</p>
+
+---
 
 ---
 
